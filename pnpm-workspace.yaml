@@ -1,0 +1,13 @@
+packages:
+  - 'packages/*'
+  - 'shared'
+
+# SDK peers 不自动安装，运行时由 DSH profile 树解析（与 dsh-web-ui 仓库一致）。
+autoInstallPeers: false
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/*'
+  - '@deepseek-ai/cordis@4.0.1'

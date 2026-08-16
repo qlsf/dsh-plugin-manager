@@ -1,0 +1,155 @@
+/** Settings card chrome (self-contained; mirrors the family card look). */
+
+.card {
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-radius: 12px;
+  background: var(--dsw-alias-bg-layer-2);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  color: var(--dsw-alias-label-primary);
+  font-family: inherit;
+}
+
+.headText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 12px;
+  color: var(--dsw-alias-label-tertiary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pending {
+  font-size: 11px;
+  color: var(--dsw-alias-state-warn-primary);
+  flex: none;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 12px 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fieldName {
+  font-size: 12px;
+  color: var(--dsw-alias-label-primary);
+}
+
+.fieldHint {
+  font-size: 11px;
+  color: var(--dsw-alias-label-tertiary);
+}
+
+.triState {
+  display: inline-flex;
+  gap: 0;
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-radius: 8px;
+  overflow: hidden;
+  align-self: flex-start;
+}
+
+.triState button {
+  padding: 4px 12px;
+  font-size: 12px;
+  color: var(--dsw-alias-label-secondary);
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--dsw-alias-border-l2);
+  cursor: pointer;
+}
+
+.triState button:last-child {
+  border-right: none;
+}
+
+.triState button[data-active] {
+  color: var(--dsw-alias-brand-primary);
+  background: var(--dsw-alias-interactive-bg-hover);
+  font-weight: 600;
+}
+
+.triState button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.save, .discard {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.save {
+  color: var(--dsw-alias-label-primary-foreground, #fff);
+  background: var(--dsw-alias-brand-primary);
+  border: none;
+}
+
+.discard {
+  color: var(--dsw-alias-label-primary);
+  background: var(--dsw-alias-interactive-bg-hover);
+  border: 1px solid var(--dsw-alias-border-l2);
+}
+
+.save:disabled, .discard:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.notExposed {
+  margin: 0;
+  font-size: 12px;
+  color: var(--dsw-alias-label-tertiary);
+  line-height: 1.6;
+}
+
+.saveFailed {
+  margin: 0;
+  font-size: 12px;
+  color: var(--dsw-alias-label-error);
+}

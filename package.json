@@ -1,0 +1,19 @@
+{
+  "name": "dsh-plugin-manager-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH Web GUI 插件管理插件（@qlsf/dsh-plugin-manager）开发工作区：把混乱的插件列表按内置/第三方分类，支持搜索、筛选、启用/禁用（热生效）、导出/导入。",
+  "scripts": {
+    "build": "pnpm --dir packages/dsh-plugin-manager run build",
+    "typecheck": "pnpm --dir packages/dsh-plugin-manager run typecheck",
+    "test": "pnpm --dir packages/dsh-plugin-manager run test"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qlsf/dsh-plugin-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qlsf/dsh-plugin-manager/issues"
+  }
+}
